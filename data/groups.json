@@ -1,5 +1,43 @@
 [
   {
+    "id": "growth-marketing-programmatic-seo-hub-reddit-8",
+    "title": "r/emailmarketing Retention & Deliverability",
+    "platform": "Reddit",
+    "category": "Email Marketing",
+    "memberCount": "82,000+ members",
+    "description": "DKIM/SPF/DMARC authentication, automated welcome drip flows, list segmentation, and open rate optimization.",
+    "joinUrl": "https://www.reddit.com/r/emailmarketing/",
+    "tags": [
+      "email",
+      "deliverability",
+      "klaviyo",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-24"
+  },
+  {
+    "id": "growth-marketing-programmatic-seo-hub-reddit-7",
+    "title": "r/socialmediamarketing Social Growth",
+    "platform": "Reddit",
+    "category": "Social Media",
+    "memberCount": "195,000+ members",
+    "description": "Short-form video retention curves, LinkedIn personal branding frameworks, and community engagement tactics.",
+    "joinUrl": "https://www.reddit.com/r/socialmediamarketing/",
+    "tags": [
+      "social",
+      "video",
+      "engagement",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": false,
+    "lastUpdated": "2026-11-23"
+  },
+  {
     "id": "growth-marketing-programmatic-seo-hub-reddit-6",
     "title": "r/content_marketing Content Strategy",
     "platform": "Reddit",
@@ -15,7 +53,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-22"
   },
   {
@@ -701,42 +739,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "growth-marketing-programmatic-seo-hub-reddit-7",
-    "title": "r/socialmediamarketing Social Growth",
-    "platform": "Reddit",
-    "category": "Social Media",
-    "memberCount": "195,000+ members",
-    "description": "Short-form video retention curves, LinkedIn personal branding frameworks, and community engagement tactics.",
-    "joinUrl": "https://www.reddit.com/r/socialmediamarketing/",
-    "tags": [
-      "social",
-      "video",
-      "engagement",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "growth-marketing-programmatic-seo-hub-reddit-8",
-    "title": "r/emailmarketing Retention & Deliverability",
-    "platform": "Reddit",
-    "category": "Email Marketing",
-    "memberCount": "82,000+ members",
-    "description": "DKIM/SPF/DMARC authentication, automated welcome drip flows, list segmentation, and open rate optimization.",
-    "joinUrl": "https://www.reddit.com/r/emailmarketing/",
-    "tags": [
-      "email",
-      "deliverability",
-      "klaviyo",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "growth-marketing-programmatic-seo-hub-reddit-9",
