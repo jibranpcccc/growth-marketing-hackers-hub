@@ -1,5 +1,24 @@
 [
   {
+    "id": "growth-marketing-programmatic-seo-hub-reddit-12",
+    "title": "r/TechSEO Technical Audits",
+    "platform": "Reddit",
+    "category": "Technical SEO",
+    "memberCount": "48,000+ members",
+    "description": "Schema JSON-LD graph structures, canonical tags, server response headers, and indexation hygiene.",
+    "joinUrl": "https://www.reddit.com/r/TechSEO/",
+    "tags": [
+      "techseo",
+      "schema",
+      "indexing",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-30"
+  },
+  {
     "id": "growth-marketing-programmatic-seo-hub-reddit-11",
     "title": "r/bigseo Advanced Enterprise SEO",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-29"
   },
   {
@@ -796,24 +815,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "growth-marketing-programmatic-seo-hub-reddit-12",
-    "title": "r/TechSEO Technical Audits",
-    "platform": "Reddit",
-    "category": "Technical SEO",
-    "memberCount": "48,000+ members",
-    "description": "Schema JSON-LD graph structures, canonical tags, server response headers, and indexation hygiene.",
-    "joinUrl": "https://www.reddit.com/r/TechSEO/",
-    "tags": [
-      "techseo",
-      "schema",
-      "indexing",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "growth-marketing-programmatic-seo-hub-reddit-13",
