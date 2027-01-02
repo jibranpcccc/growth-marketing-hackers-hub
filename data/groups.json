@@ -1,5 +1,23 @@
 [
   {
+    "id": "growth-marketing-programmatic-seo-hub-forum-27",
+    "title": "Moz Q&A Search Community",
+    "platform": "Forum",
+    "category": "SEO Best Practices",
+    "memberCount": "140,000+ members",
+    "description": "Authoritative search marketing advice on canonicalization, link equity, and algorithmic penalties.",
+    "joinUrl": "https://moz.com/community/q",
+    "tags": [
+      "moz",
+      "seo",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "growth-marketing-programmatic-seo-hub-forum-26",
     "title": "GrowthHackers Community Forum",
     "platform": "Forum",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1070,23 +1088,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "growth-marketing-programmatic-seo-hub-forum-27",
-    "title": "Moz Q&A Search Community",
-    "platform": "Forum",
-    "category": "SEO Best Practices",
-    "memberCount": "140,000+ members",
-    "description": "Authoritative search marketing advice on canonicalization, link equity, and algorithmic penalties.",
-    "joinUrl": "https://moz.com/community/q",
-    "tags": [
-      "moz",
-      "seo",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "growth-marketing-programmatic-seo-hub-forum-28",
